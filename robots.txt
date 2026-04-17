@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.conceptwala.com/sitemap.xml
+
+# Concept Wala – IIT-JEE & NEET Coaching Patna, Bihar
